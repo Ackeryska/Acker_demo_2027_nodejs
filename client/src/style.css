@@ -15,6 +15,9 @@
   background-color: #fff;
 }
 
+.tableItem.low-stock {
+  background-color: #ffcccc;
+}
 .image {
   max-width: 200px;
   height: auto;
